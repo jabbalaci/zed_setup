@@ -1,0 +1,155 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      // "shift shift": "file_finder::Toggle"
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      // "j k": "vim::NormalBefore"
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-divide": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": true,
+        },
+      ],
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-/": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+        },
+      ],
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-d": "editor::DuplicateLineDown",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-alt-shift-down": "editor::DuplicateLineDown",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-t": "terminal_panel::Toggle",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-`": "terminal_panel::Toggle",
+    },
+  },
+  // START: Code Runner
+  {
+    "context": "Editor && extension == py",
+    "bindings": {
+      "alt-r": [
+        "task::Spawn",
+        {
+          "task_name": "run-py",
+        },
+      ],
+    },
+  },
+  {
+    "context": "Editor && extension == nim",
+    "bindings": {
+      "alt-r": [
+        "task::Spawn",
+        {
+          "task_name": "run-nim",
+        },
+      ],
+    },
+  },
+  {
+    "context": "Editor && extension == c",
+    "bindings": {
+      "alt-r": [
+        "task::Spawn",
+        {
+          "task_name": "run-c",
+        },
+      ],
+    },
+  },
+  // END: Code Runner
+  {
+    "context": "Workspace",
+    "bindings": {
+      "alt-j": "workspace::ToggleBottomDock",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-j": "workspace::ToggleBottomDock",
+    },
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "alt-w": "pane::CloseActiveItem",
+    },
+  },
+  {
+    "context": "Terminal",
+    "unbind": {
+      "ctrl-shift-w": "pane::CloseActiveItem",
+    },
+  },
+  {
+    "bindings": {
+      "super-v": "workspace::ToggleVimMode",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "super-p": "settings_profile_selector::Toggle",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-alt-super-p": "settings_profile_selector::Toggle",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-alt-s": "workspace::SaveWithoutFormat",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-k s": "workspace::SaveWithoutFormat",
+    },
+  },
+]
